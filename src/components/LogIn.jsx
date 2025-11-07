@@ -40,6 +40,7 @@ const LogIn = () => {
                 const errorMessage = error.message;
                 toast(errorMessage)
             });
+            setLoading(false);
     }
     const handleLogIn = (e) => {
         e.preventDefault();
@@ -57,6 +58,7 @@ const LogIn = () => {
                 const errorMessage = error.message;
                 toast(errorMessage)
             });
+            setLoading(false);
     }
     return (
         <div>

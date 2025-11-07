@@ -26,6 +26,7 @@ const SignUp = () => {
                     error.message
                 );
             });
+            setLoading(false);
     }
     const handleSignup = (e) => {
         e.preventDefault();
@@ -71,6 +72,7 @@ const SignUp = () => {
                     );
                 }
             });
+            setLoading(false);
     }
     return (
         <div>
